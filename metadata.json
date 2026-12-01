@@ -1,0 +1,6 @@
+{
+  "name": "Attendance Tracker",
+  "description": "Single-page student attendance tracker for managing subjects, logging classes, and monitoring minimum attendance targets using localStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
